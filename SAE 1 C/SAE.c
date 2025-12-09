@@ -1,6 +1,6 @@
 #include <stdio.h>
 #include <stdlib.h>
-#pragma warning(disable: 4996)
+#pragma warning(disable: 4996 6031 6262 6054)
 #include <string.h>
 #include <math.h>
 #include <assert.h>
@@ -32,7 +32,7 @@ typedef struct {
     int num_semes;
     int nb_an;
     int nb_note;
-    }Etudiant;
+    } Etudiant;
 
 //Construit l'affichage des notes d'un étudiant par UE grâce à la boucle de la fonction curs
 void buildnote(Etudiant etu[], int annee, int num_etu, int j, int i, int semestre_suivi){
@@ -460,6 +460,7 @@ void dem (Etudiant etu[], int nb_inscrit, char commande[]){
     }
 }
 
+// Jury de fin d'année (fonction jury impair si année = 1 3 5 et jury pair si année = 2 4 6)
 void jury(Etudiant etu[], int nb_inscrit){
     int semes;
     scanf("%d", &semes);
